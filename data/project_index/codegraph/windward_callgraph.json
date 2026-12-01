@@ -1,0 +1,4087 @@
+{
+  "org.flmelody.core.AbstractRouterGroup": {
+    "setGroupPath(String)": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "end()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "sse(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ws(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "resources(String, String[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#get(String, EnhancedFunction)",
+          "lines": [
+            93
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#put(String, EnhancedFunction)",
+          "lines": [
+            109
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#post(String, EnhancedFunction)",
+          "lines": [
+            125
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#delete(String, EnhancedFunction)",
+          "lines": [
+            141
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#sse(String, EnhancedFunction)",
+          "lines": [
+            147
+          ]
+        }
+      ]
+    },
+    "matchRouter(String, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#findRouter(String, String)",
+          "lines": [
+            295,
+            301
+          ]
+        }
+      ]
+    },
+    "registerRouter(String, String, I, Class)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#ws(String, Consumer)",
+          "lines": [
+            152
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#resources(String, String[])",
+          "lines": [
+            163
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#http(HttpMethod, String, Supplier)",
+          "lines": [
+            178
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#http(HttpMethod, String, Consumer)",
+          "lines": [
+            185
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#http(HttpMethod, String, EnhancedFunction)",
+          "lines": [
+            192
+          ]
+        }
+      ]
+    },
+    "checkPlaceholder(String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            266
+          ]
+        }
+      ]
+    },
+    "AbstractRouterGroup(M)": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "AbstractRouterGroup(M, String)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.AbstractHttpWindwardContext": {
+    "readJson(Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "readJson(Type)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "bindJson(Class, Class[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "bindJson(Type, Class[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "redirect(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "redirect(int, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#redirect(String)",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "html(String, M)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.ViewWindwardContext#doOnResponse(R)",
+          "lines": [
+            39
+          ]
+        }
+      ]
+    },
+    "AbstractHttpWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.AbstractWindwardContext": {
+    "getRequestParameter(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getRequestParameters(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getPathVariables()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getRequestBody()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "windwardRequest()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            55
+          ]
+        }
+      ]
+    },
+    "close()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "isClosed()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "writeJson(T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.JsonWindwardContext#doOnResponse(R)",
+          "lines": [
+            47
+          ]
+        }
+      ]
+    },
+    "writeJson(int, T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeJson(T)",
+          "lines": [
+            90
+          ]
+        }
+      ]
+    },
+    "writeString(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "writeString(int, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeString(String)",
+          "lines": [
+            102
+          ]
+        }
+      ]
+    },
+    "write(String, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "write(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeJson(int, T)",
+          "lines": [
+            96
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeString(int, String)",
+          "lines": [
+            108
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#write(String, T)",
+          "lines": [
+            114
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#write(int, String, T)",
+          "lines": [
+            76
+          ]
+        }
+      ]
+    },
+    "AbstractWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.EmptyWindwardContext": {
+    "getRequestParameter(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getRequestParameters(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getPathVariables()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getRequestBody()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "windwardRequest()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "close()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "isClosed()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "write(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "writeJson(int, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "writeString(int, String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.EnhancedWindwardContext": {
+    "execute(EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "doOnRequest()": {
+      "type": "PROTECTED",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.EnhancedWindwardContext#execute(EnhancedFunction)",
+          "lines": [
+            35
+          ]
+        }
+      ]
+    },
+    "doOnResponse(R)": {
+      "type": "PROTECTED",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.EnhancedWindwardContext#execute(EnhancedFunction)",
+          "lines": [
+            37
+          ]
+        }
+      ]
+    },
+    "EnhancedWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.HttpBasicWindwardContext": {
+    "readJson(Class)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "readJson(Type)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "bindJson(Class, Class[])": {
+      "type": "NONE",
+      "caller": []
+    },
+    "bindJson(Type, Class[])": {
+      "type": "NONE",
+      "caller": []
+    },
+    "redirect(String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "redirect(int, String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "html(String, M)": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.ResourceWindwardContext": {
+    "getMatchedPath()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            59
+          ]
+        }
+      ]
+    },
+    "ResourceWindwardContext(WindwardRequest, WindwardResponse, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            238
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.context.SimpleWindwardContext": {
+    "SimpleWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            217,
+            223
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.context.support.HttpKind": {},
+  "org.flmelody.core.context.support.JsonWindwardContext": {
+    "doOnRequest()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "doOnResponse(R)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "JsonWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.support.SseWindwardContext": {
+    "doOnRequest()": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "doOnResponse(R)": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "SseWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.support.ViewWindwardContext": {
+    "doOnRequest()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "doOnResponse(R)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ViewWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.context.WindwardContext": {
+    "getRequestParameter(String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "getRequestParameters(String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "getPathVariables()": {
+      "type": "NONE",
+      "caller": []
+    },
+    "getRequestBody()": {
+      "type": "NONE",
+      "caller": []
+    },
+    "windwardRequest()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.LoggingFilter#filter(WindwardContext)",
+          "lines": [
+            30
+          ]
+        }
+      ]
+    },
+    "close()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            262
+          ]
+        }
+      ]
+    },
+    "isClosed()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            251
+          ]
+        }
+      ]
+    },
+    "isCacheable()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            83
+          ]
+        }
+      ]
+    },
+    "write(String, T)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "write(int, String, T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#write(String, T)",
+          "lines": [
+            93
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    },
+    "writeJson(T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            288
+          ]
+        }
+      ]
+    },
+    "writeJson(int, T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#writeJson(T)",
+          "lines": [
+            113
+          ]
+        }
+      ]
+    },
+    "writeString(String)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            290
+          ]
+        }
+      ]
+    },
+    "writeString(int, String)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#writeString(String)",
+          "lines": [
+            131
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultNotFoundHandler#handle(WindwardContext)",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            259
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            298
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.DefaultNotFoundHandler": {
+    "handle(WindwardContext)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "supported(Exception)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getOrder()": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.DefaultRequestReader": {
+    "readJson(String, Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "readJson(String, Type)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "bindJson(String, Class, Class[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "bindJson(String, Type, Class[])": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.DefaultRouterGroup": {
+    "isResourceGroup()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "DefaultRouterGroup(Windward)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "DefaultRouterGroup(Windward, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#group(String)",
+          "lines": [
+            174
+          ]
+        }
+      ]
+    },
+    "DefaultRouterGroup(Windward, String, boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#resourceGroup(String)",
+          "lines": [
+            188
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.HandlerNotFoundException": {
+    "HandlerNotFoundException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            272,
+            293
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.JsonDeserializeException": {
+    "JsonDeserializeException(Throwable)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.json.GsonPlugin#toObject(String, Class)",
+          "lines": [
+            62
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.json.JacksonPlugin#toObject(String, Class)",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.json.JacksonPlugin#toObject(I, Type)",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.GsonUtil#toObject(String, Class)",
+          "lines": [
+            62
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.JacksonUtil#toObject(String, Class)",
+          "lines": [
+            64
+          ]
+        }
+      ]
+    },
+    "JsonDeserializeException(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.exception.JsonException": {
+    "JsonException(Throwable)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "JsonException(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.exception.JsonSerializeException": {
+    "JsonSerializeException(Throwable)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.json.GsonPlugin#toJson(I)",
+          "lines": [
+            52
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.json.JacksonPlugin#toJson(I)",
+          "lines": [
+            54
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.GsonUtil#toJson(I)",
+          "lines": [
+            46
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.JacksonUtil#toJson(I)",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    },
+    "JsonSerializeException(String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.exception.NoRequestBodyException": {},
+  "org.flmelody.core.exception.PluginMissException": {
+    "PluginMissException(Throwable)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "PluginMissException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#plugin(Class)",
+          "lines": [
+            336
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.ResourceNotFoundException": {
+    "ResourceNotFoundException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.ViewWindwardContext#doOnResponse(R)",
+          "lines": [
+            37
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            80,
+            84
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            102
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.RouterMappingException": {
+    "RouterMappingException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#checkPlaceholder(String)",
+          "lines": [
+            297
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.ServerException": {
+    "ServerException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyHttpServer#run()",
+          "lines": [
+            79
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.ValidationException": {
+    "ValidationException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.JsonWindwardContext#doOnRequest()",
+          "lines": [
+            42
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Class, Class[])",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Type, Class[])",
+          "lines": [
+            55
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.ValidationUtil#validate(T, Class[])",
+          "lines": [
+            80
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.exception.WindwardException": {
+    "WindwardException(Throwable)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            90
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            93
+          ]
+        }
+      ]
+    },
+    "WindwardException(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#resources(String, String[])",
+          "lines": [
+            159
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#redirect(int, String)",
+          "lines": [
+            80
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            115,
+            87,
+            94
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.ExceptionHandler": {
+    "handle(WindwardContext)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handleException(WindwardContext, Exception)",
+          "lines": [
+            311
+          ]
+        }
+      ]
+    },
+    "supported(Exception)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handleException(WindwardContext, Exception)",
+          "lines": [
+            310
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.Filter": {
+    "filter(WindwardContext)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            256
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.FunctionMetaInfo": {
+    "getPath()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            241
+          ]
+        }
+      ]
+    },
+    "getFunction()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            274
+          ]
+        }
+      ]
+    },
+    "getContext()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            221
+          ]
+        }
+      ]
+    },
+    "getParameterType()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            227
+          ]
+        }
+      ]
+    },
+    "getResultType()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getPathVariables()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#matchRouter(String, String)",
+          "lines": [
+            243
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            224,
+            231,
+            235,
+            239
+          ]
+        }
+      ]
+    },
+    "getFunctionDefinition()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            276
+          ]
+        }
+      ]
+    },
+    "FunctionMetaInfo(String, I, Class, Map)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            267
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.Handler": {},
+  "org.flmelody.core.HttpHeader": {},
+  "org.flmelody.core.HttpMethod": {},
+  "org.flmelody.core.HttpServer": {
+    "run()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#run()",
+          "lines": [
+            163
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.HttpStatus": {
+    "value()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#redirect(String)",
+          "lines": [
+            68
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#redirect(int, String)",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            107
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeJson(T)",
+          "lines": [
+            90
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#writeString(String)",
+          "lines": [
+            102
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#write(String, T)",
+          "lines": [
+            114
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#write(String, T)",
+          "lines": [
+            93
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#writeJson(T)",
+          "lines": [
+            113
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.WindwardContext#writeString(String)",
+          "lines": [
+            131
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultNotFoundHandler#handle(WindwardContext)",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            260
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            299
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            51,
+            68
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#writeBinaryData(T)",
+          "lines": [
+            88
+          ]
+        }
+      ]
+    },
+    "reasonPhrase()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.DefaultNotFoundHandler#handle(WindwardContext)",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            261
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            300
+          ]
+        }
+      ]
+    },
+    "HttpStatus(int, String)": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.LoggingFilter": {
+    "filter(WindwardContext)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.MediaType": {
+    "detectMediaType(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.JsonWindwardContext#doOnRequest()",
+          "lines": [
+            37
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "MediaType(String, String, String)": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.netty.handler.HttpResponseEncoder": {
+    "encode(ChannelHandlerContext, FullHttpResponse, List)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.netty.handler.HttpServerHandler": {
+    "channelRead0(ChannelHandlerContext, Object)": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "userEventTriggered(ChannelHandlerContext, Object)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "exceptionCaught(ChannelHandlerContext, Throwable)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "extractHandlers(ChannelHandlerContext, String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            102
+          ]
+        }
+      ]
+    },
+    "prepareHeaders(HttpHeaders)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            205
+          ]
+        }
+      ]
+    },
+    "initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            82
+          ]
+        }
+      ]
+    },
+    "handle(FunctionMetaInfo, WindwardContext)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            113
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            129
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            146
+          ]
+        }
+      ]
+    },
+    "execute(FunctionMetaInfo, WindwardContext)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            266
+          ]
+        }
+      ]
+    },
+    "handleException(WindwardContext, Exception)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#execute(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            296
+          ]
+        }
+      ]
+    },
+    "isWebsocketUpgrade(HttpHeaders)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            88
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.netty.handler.SocketTailHandler": {
+    "userEventTriggered(ChannelHandlerContext, Object)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "exceptionCaught(ChannelHandlerContext, Throwable)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.netty.handler.WebSocketHandler": {
+    "channelRead(ChannelHandlerContext, Object)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.netty.NettyHttpServer": {
+    "run()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "NettyHttpServer(int)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            127
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.netty.NettyResponseWriter": {
+    "write(int, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "write(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, T)",
+          "lines": [
+            53
+          ]
+        }
+      ]
+    },
+    "write(int, String, Map, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "write(int, String, T, boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, T)",
+          "lines": [
+            58
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#writeAndClose(int, String, T)",
+          "lines": [
+            110
+          ]
+        }
+      ]
+    },
+    "write(int, String, Map, T, boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, Map, T)",
+          "lines": [
+            63
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, T, boolean)",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    "writeAndClose(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "close()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, Map, T, boolean)",
+          "lines": [
+            104
+          ]
+        }
+      ]
+    },
+    "NettyResponseWriter(ChannelHandlerContext, boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            215
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.Order": {
+    "getOrder()": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.json.AutoJsonBinder": {},
+  "org.flmelody.core.plugin.json.GsonPlugin": {
+    "toJson(I)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.json.GsonPlugin#toObject(I, Type)",
+          "lines": [
+            70
+          ]
+        }
+      ]
+    },
+    "toObject(String, Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "toObject(I, Type)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.json.JacksonPlugin": {
+    "toJson(I)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.json.JacksonPlugin#toObject(I, Type)",
+          "lines": [
+            72
+          ]
+        }
+      ]
+    },
+    "toObject(String, Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "toObject(I, Type)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.json.JsonPlugin": {
+    "toJson(I)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, Map, T, boolean)",
+          "lines": [
+            85
+          ]
+        }
+      ]
+    },
+    "toObject(String, Class)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#readJson(String, Class)",
+          "lines": [
+            33,
+            31
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.ValidationUtil#validate(JsonPlugin, String, Class, Class[])",
+          "lines": [
+            51
+          ]
+        }
+      ]
+    },
+    "toObject(I, Type)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            105
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#readJson(String, Type)",
+          "lines": [
+            39,
+            41
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.ValidationUtil#validate(JsonPlugin, String, Type, Class[])",
+          "lines": [
+            66
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.Plugin": {},
+  "org.flmelody.core.plugin.PluginSlot": {
+    "slot(Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#registerPlugin(Class, Plugin)",
+          "lines": [
+            260
+          ]
+        }
+      ]
+    },
+    "PluginSlot(Class)": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resolver.CompositePluginResolver": {
+    "resolve(Windward, Plugin)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "registerResolver(PluginResolver)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "CompositePluginResolver()": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resolver.PluginResolver": {
+    "resolve(Windward, Plugin)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resolver.CompositePluginResolver#resolve(Windward, Plugin)",
+          "lines": [
+            35
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#registerPlugin(Class, Plugin)",
+          "lines": [
+            258
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.resolver.ViewPluginResolver": {
+    "resolve(Windward, Plugin)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin": {
+    "accept(WindwardContext)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.ResourcePluginProxy#accept(WindwardContext)",
+          "lines": [
+            46
+          ]
+        }
+      ]
+    },
+    "findResource(String, StaticResource)": {
+      "type": "PROTECTED",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            59
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            68,
+            53,
+            89,
+            77
+          ]
+        }
+      ]
+    },
+    "mappingResource(String, String[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#resources(String, String[])",
+          "lines": [
+            166
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin": {
+    "appendPages(String[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "findResource(String, StaticResource)": {
+      "type": "PROTECTED",
+      "caller": []
+    },
+    "FixedStaticResourcePlugin()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "FixedStaticResourcePlugin(boolean)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resource.ResourcePlugin": {
+    "mappingResource(String, String[])": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resource.ResourcePluginProxy": {
+    "current()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#resources(String, String[])",
+          "lines": [
+            166
+          ]
+        }
+      ]
+    },
+    "accept(WindwardContext)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ResourcePluginProxy()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.resource.StaticResource": {
+    "newBuilder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            57
+          ]
+        }
+      ]
+    },
+    "newBuilder(StaticResource)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            70,
+            91,
+            79
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.StaticResource#newBuilder()",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    },
+    "getFileUri()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            82,
+            72,
+            77
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            55
+          ]
+        }
+      ]
+    },
+    "StaticResource()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.StaticResource#newBuilder()",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.resource.StaticResource.StaticResourceBuilder": {
+    "fileUri(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            70,
+            91,
+            79
+          ]
+        }
+      ]
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            70,
+            91,
+            79
+          ]
+        }
+      ]
+    },
+    "StaticResourceBuilder(StaticResource)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resource.StaticResource#newBuilder(StaticResource)",
+          "lines": [
+            31
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.view.AbstractViewPlugin": {
+    "setTemplateLocationPrefix(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resolver.ViewPluginResolver#resolve(Windward, Plugin)",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    },
+    "supportedExtension(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            98
+          ]
+        }
+      ]
+    },
+    "resolveView(String, Map)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "AbstractViewPlugin()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "AbstractViewPlugin(String, String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.view.freemarker.FreemarkerView": {
+    "render(String, Map)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "FreemarkerView()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#prepareDefault(Windward)",
+          "lines": [
+            145
+          ]
+        }
+      ]
+    },
+    "FreemarkerView(String, String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.view.groovy.GroovyView": {
+    "render(String, Map)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "GroovyView()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#prepareDefault(Windward)",
+          "lines": [
+            139
+          ]
+        }
+      ]
+    },
+    "GroovyView(String, String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.view.thymeleaf.ThymeleafView": {
+    "render(String, Map)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ThymeleafView()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#prepareDefault(Windward)",
+          "lines": [
+            142
+          ]
+        }
+      ]
+    },
+    "ThymeleafView(String, String)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.view.ViewEngineDetector": {},
+  "org.flmelody.core.plugin.view.ViewPlugin": {
+    "supportedExtension(String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "render(String, Map)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.view.AbstractViewPlugin#resolveView(String, Map)",
+          "lines": [
+            52
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.plugin.ws.ExtensionalWebSocketPlugin": {
+    "isMatch(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#extractHandlers(ChannelHandlerContext, String)",
+          "lines": [
+            154
+          ]
+        }
+      ]
+    },
+    "getWebSocketCodecs()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#extractHandlers(ChannelHandlerContext, String)",
+          "lines": [
+            155
+          ]
+        }
+      ]
+    },
+    "getWebSocketParsers()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#extractHandlers(ChannelHandlerContext, String)",
+          "lines": [
+            156
+          ]
+        }
+      ]
+    },
+    "ExtensionalWebSocketPlugin()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ExtensionalWebSocketPlugin(List, List)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ExtensionalWebSocketPlugin(String, List, List)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.plugin.ws.WebSocketPlugin": {},
+  "org.flmelody.core.RequestReader": {
+    "readJson(String, Class)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#readJson(String, Class)",
+          "lines": [
+            114
+          ]
+        }
+      ]
+    },
+    "readJson(String, Type)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#readJson(String, Type)",
+          "lines": [
+            120
+          ]
+        }
+      ]
+    },
+    "bindJson(String, Class, Class[])": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#bindJson(String, Class, Class[])",
+          "lines": [
+            126
+          ]
+        }
+      ]
+    },
+    "bindJson(String, Type, Class[])": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#bindJson(String, Type, Class[])",
+          "lines": [
+            132
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.ResponseWriter": {
+    "write(int, T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#write(int, T)",
+          "lines": [
+            34
+          ]
+        }
+      ]
+    },
+    "write(int, String, T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#write(int, String, T)",
+          "lines": [
+            46
+          ]
+        }
+      ]
+    },
+    "write(int, String, Map, T)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#write(int, String, Map, T)",
+          "lines": [
+            59
+          ]
+        }
+      ]
+    },
+    "write(int, String, T, boolean)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "write(int, String, Map, T, boolean)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "writeAndClose(int, String, T)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "close()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#close()",
+          "lines": [
+            64
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.Router": {
+    "http(HttpMethod, String, Supplier)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "http(HttpMethod, String, Consumer)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "http(HttpMethod, String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#http(HttpMethod, String, EnhancedFunction)",
+          "lines": [
+            395
+          ]
+        }
+      ]
+    },
+    "get(String, Supplier)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "get(String, Consumer)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "get(String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#get(String, EnhancedFunction)",
+          "lines": [
+            415
+          ]
+        }
+      ]
+    },
+    "put(String, Supplier)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "put(String, Consumer)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "put(String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#put(String, EnhancedFunction)",
+          "lines": [
+            436
+          ]
+        }
+      ]
+    },
+    "post(String, Supplier)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "post(String, Consumer)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "post(String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#post(String, EnhancedFunction)",
+          "lines": [
+            457
+          ]
+        }
+      ]
+    },
+    "delete(String, Supplier)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "delete(String, Consumer)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "delete(String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#delete(String, EnhancedFunction)",
+          "lines": [
+            478
+          ]
+        }
+      ]
+    },
+    "sse(String, EnhancedFunction)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#sse(String, EnhancedFunction)",
+          "lines": [
+            486
+          ]
+        }
+      ]
+    },
+    "ws(String, Consumer)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#ws(String, Consumer)",
+          "lines": [
+            493
+          ]
+        }
+      ]
+    },
+    "resource(String[])": {
+      "type": "NONE",
+      "caller": []
+    },
+    "resources(String, String[])": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#resources(String, String[])",
+          "lines": [
+            506
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.RouterGroup": {
+    "matchRouter(String, String)": {
+      "type": "NONE",
+      "caller": []
+    },
+    "end()": {
+      "type": "NONE",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.SseEjector": {},
+  "org.flmelody.core.wind.AbstractWindManager": {
+    "join(Listener)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "loadEvent(Event)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "triggerEvent()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "AbstractWindManager(Windward)": {
+      "type": "PROTECTED",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.wind.DefaultWindManager": {
+    "DefaultWindManager(Windward)": {
+      "type": "PUBLIC",
+      "caller": []
+    }
+  },
+  "org.flmelody.core.wind.event.Event": {},
+  "org.flmelody.core.wind.event.RouterBindEvent": {
+    "builder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "getRequestUrl()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getClassname()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getMethod()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "RouterBindEvent()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.wind.event.RouterBindEvent#builder()",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.wind.event.RouterBindEvent.RouterBindEventBuilder": {
+    "requestUrl(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "classname(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "method(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            282
+          ]
+        }
+      ]
+    },
+    "RouterBindEventBuilder(RouterBindEvent)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.wind.event.RouterBindEvent#builder()",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.wind.listener.Listener": {
+    "cope(Windward, Event)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.wind.AbstractWindManager#triggerEvent()",
+          "lines": [
+            52
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.wind.WindManager": {
+    "join(Listener)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#registerListener(Listener[])",
+          "lines": [
+            233
+          ]
+        }
+      ]
+    },
+    "loadEvent(Event)": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#publishEvent(Event[])",
+          "lines": [
+            280
+          ]
+        }
+      ]
+    },
+    "triggerEvent()": {
+      "type": "NONE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#beforeStart()",
+          "lines": [
+            152
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.Windward": {
+    "setup()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "setup(int, Filter[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup()",
+          "lines": [
+            84
+          ]
+        }
+      ]
+    },
+    "setup(int, String, Filter[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, Filter[])",
+          "lines": [
+            95
+          ]
+        }
+      ]
+    },
+    "setup(int, String, String, String, Filter[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, Filter[])",
+          "lines": [
+            107
+          ]
+        }
+      ]
+    },
+    "prepareDefault(Windward)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            133
+          ]
+        }
+      ]
+    },
+    "beforeStart()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#run()",
+          "lines": [
+            161
+          ]
+        }
+      ]
+    },
+    "run()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "group(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#http(HttpMethod, String, Supplier)",
+          "lines": [
+            379
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#http(HttpMethod, String, Consumer)",
+          "lines": [
+            387
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#http(HttpMethod, String, EnhancedFunction)",
+          "lines": [
+            395
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#get(String, Supplier)",
+          "lines": [
+            401
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#get(String, Consumer)",
+          "lines": [
+            407
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#get(String, EnhancedFunction)",
+          "lines": [
+            415
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#put(String, Supplier)",
+          "lines": [
+            422
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#put(String, Consumer)",
+          "lines": [
+            428
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#put(String, EnhancedFunction)",
+          "lines": [
+            436
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#post(String, Supplier)",
+          "lines": [
+            443
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#post(String, Consumer)",
+          "lines": [
+            449
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#post(String, EnhancedFunction)",
+          "lines": [
+            457
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#delete(String, Supplier)",
+          "lines": [
+            464
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#delete(String, Consumer)",
+          "lines": [
+            470
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#delete(String, EnhancedFunction)",
+          "lines": [
+            478
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#sse(String, EnhancedFunction)",
+          "lines": [
+            486
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#ws(String, Consumer)",
+          "lines": [
+            493
+          ]
+        }
+      ]
+    },
+    "resourceGroup(String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#resources(String, String[])",
+          "lines": [
+            506
+          ]
+        }
+      ]
+    },
+    "registerFilter(Filter[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            128
+          ]
+        }
+      ]
+    },
+    "registerExceptionHandler(ExceptionHandler[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            128
+          ]
+        }
+      ]
+    },
+    "registerListener(Listener[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "registerPlugin(PluginSlot, Plugin)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            128
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#prepareDefault(Windward)",
+          "lines": [
+            145,
+            139,
+            142
+          ]
+        }
+      ]
+    },
+    "registerPlugin(Class, Plugin)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#registerPlugin(PluginSlot, Plugin)",
+          "lines": [
+            246
+          ]
+        }
+      ]
+    },
+    "publishEvent(Event[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            280
+          ]
+        }
+      ]
+    },
+    "findRouter(String, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            79
+          ]
+        }
+      ]
+    },
+    "filters()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handle(FunctionMetaInfo, WindwardContext)",
+          "lines": [
+            254
+          ]
+        }
+      ]
+    },
+    "exceptionHandlers()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#handleException(WindwardContext, Exception)",
+          "lines": [
+            306
+          ]
+        }
+      ]
+    },
+    "plugin(Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            105
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#readJson(String, Class)",
+          "lines": [
+            33,
+            31
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#readJson(String, Type)",
+          "lines": [
+            39,
+            41
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Class, Class[])",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Type, Class[])",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.NettyResponseWriter#write(int, String, Map, T, boolean)",
+          "lines": [
+            85
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.ResourcePluginProxy#accept(WindwardContext)",
+          "lines": [
+            40
+          ]
+        }
+      ]
+    },
+    "plugins(Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            97
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#extractHandlers(ChannelHandlerContext, String)",
+          "lines": [
+            152
+          ]
+        }
+      ]
+    },
+    "getContextPath()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getTemplateRoot()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.plugin.resolver.ViewPluginResolver#resolve(Windward, Plugin)",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    },
+    "getStaticResourceLocation()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "then()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "http(HttpMethod, String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "get(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "put(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "post(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, Supplier)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "delete(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "sse(String, EnhancedFunction)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "ws(String, Consumer)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "resource(String[])": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "resources(String, String[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#resource(String[])",
+          "lines": [
+            500
+          ]
+        }
+      ]
+    },
+    "Windward(String, String, String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.Windward#setup(int, String, String, String, Filter[])",
+          "lines": [
+            126
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.WindwardRequest": {
+    "newBuild()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "getMethod()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getHeader(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.support.JsonWindwardContext#doOnRequest()",
+          "lines": [
+            36
+          ]
+        }
+      ]
+    },
+    "getHeaders()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getUri()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.LoggingFilter#filter(WindwardContext)",
+          "lines": [
+            30
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#accept(WindwardContext)",
+          "lines": [
+            56
+          ]
+        }
+      ]
+    },
+    "getQuerystring()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#getRequestParameter(String)",
+          "lines": [
+            42
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#getRequestParameters(String)",
+          "lines": [
+            53
+          ]
+        }
+      ]
+    },
+    "getPathVariables()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#getPathVariables()",
+          "lines": [
+            59
+          ]
+        }
+      ]
+    },
+    "getRequestBody()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#readJson(Class)",
+          "lines": [
+            44
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#readJson(Type)",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#bindJson(Class, Class[])",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#bindJson(Type, Class[])",
+          "lines": [
+            62
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#getRequestBody()",
+          "lines": [
+            65
+          ]
+        }
+      ]
+    },
+    "readJson(String, Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#readJson(Class)",
+          "lines": [
+            44
+          ]
+        }
+      ]
+    },
+    "readJson(String, Type)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#readJson(Type)",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    },
+    "bindJson(String, Class, Class[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#bindJson(Class, Class[])",
+          "lines": [
+            56
+          ]
+        }
+      ]
+    },
+    "bindJson(String, Type, Class[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#bindJson(Type, Class[])",
+          "lines": [
+            62
+          ]
+        }
+      ]
+    },
+    "WindwardRequest()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#newBuild()",
+          "lines": [
+            39
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.WindwardRequest.WindwardRequestBuilder": {
+    "method(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "uri(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "keepAlive(Boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "headers(Map)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "querystring(Map)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            204
+          ]
+        }
+      ]
+    },
+    "pathVariables(Map)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            224,
+            231,
+            235,
+            239
+          ]
+        }
+      ]
+    },
+    "requestBody(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            212
+          ]
+        }
+      ]
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            224,
+            231,
+            218,
+            235,
+            239
+          ]
+        }
+      ]
+    },
+    "WindwardRequestBuilder(WindwardRequest)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardRequest#newBuild()",
+          "lines": [
+            39
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.WindwardResponse": {
+    "write(int, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "write(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#write(int, String, T)",
+          "lines": [
+            120
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#writeBinaryData(T)",
+          "lines": [
+            88
+          ]
+        }
+      ]
+    },
+    "write(int, String, Map, T)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#redirect(int, String)",
+          "lines": [
+            77
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.context.AbstractHttpWindwardContext#html(String, M)",
+          "lines": [
+            106
+          ]
+        }
+      ]
+    },
+    "close()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.context.AbstractWindwardContext#close()",
+          "lines": [
+            78
+          ]
+        }
+      ]
+    },
+    "newBuilder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            215
+          ]
+        }
+      ]
+    },
+    "WindwardResponse()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#newBuilder()",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.WindwardResponse.WindwardResponseBuild": {
+    "responseWriter(ResponseWriter)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            215
+          ]
+        }
+      ]
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            240,
+            225,
+            232,
+            218,
+            236
+          ]
+        }
+      ]
+    },
+    "WindwardResponseBuild(WindwardResponse)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.WindwardResponse#newBuilder()",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.ws.codec.WebSocketCodec": {},
+  "org.flmelody.core.ws.codec.WebSocketDecoder": {},
+  "org.flmelody.core.ws.codec.WebSocketEncoder": {},
+  "org.flmelody.core.ws.WebSocketEvent": {},
+  "org.flmelody.core.ws.WebSocketFireEvent": {
+    "getEvent()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            127
+          ]
+        }
+      ]
+    },
+    "getData()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            128
+          ]
+        }
+      ]
+    },
+    "builder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            38
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.WebSocketHandler#channelRead(ChannelHandlerContext, Object)",
+          "lines": [
+            39,
+            56,
+            46
+          ]
+        }
+      ]
+    },
+    "WebSocketFireEvent()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.ws.WebSocketFireEvent#builder()",
+          "lines": [
+            37
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.ws.WebSocketFireEvent.WebSocketFireEventBuilder": {
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            38
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.WebSocketHandler#channelRead(ChannelHandlerContext, Object)",
+          "lines": [
+            39,
+            56,
+            46
+          ]
+        }
+      ]
+    },
+    "reset()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            38
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.WebSocketHandler#channelRead(ChannelHandlerContext, Object)",
+          "lines": [
+            39,
+            56,
+            46
+          ]
+        }
+      ]
+    },
+    "event(WebSocketEvent)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            38
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.SocketTailHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.WebSocketHandler#channelRead(ChannelHandlerContext, Object)",
+          "lines": [
+            39,
+            56,
+            46
+          ]
+        }
+      ]
+    },
+    "data(Object)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.WebSocketHandler#channelRead(ChannelHandlerContext, Object)",
+          "lines": [
+            39,
+            56,
+            46
+          ]
+        }
+      ]
+    },
+    "WebSocketFireEventBuilder(WebSocketFireEvent)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.ws.WebSocketFireEvent#builder()",
+          "lines": [
+            37
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.core.ws.WebSocketParser": {},
+  "org.flmelody.core.ws.WebSocketWindwardContext": {
+    "setWebSocketEvent(WebSocketEvent)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            127
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            144
+          ]
+        }
+      ]
+    },
+    "setWebSocketData(Object)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#userEventTriggered(ChannelHandlerContext, Object)",
+          "lines": [
+            128
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#exceptionCaught(ChannelHandlerContext, Throwable)",
+          "lines": [
+            145
+          ]
+        }
+      ]
+    },
+    "setHttpResponse(boolean)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#channelRead0(ChannelHandlerContext, Object)",
+          "lines": [
+            111
+          ]
+        }
+      ]
+    },
+    "getWebSocketEvent()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getWebSocketData()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "isUpgradedContext()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "upgradeContext()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#setWebSocketEvent(WebSocketEvent)",
+          "lines": [
+            43
+          ]
+        }
+      ]
+    },
+    "write(int, String, T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "writeBinaryData(T)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "processCheck()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#write(int, String, T)",
+          "lines": [
+            75
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.ws.WebSocketWindwardContext#writeBinaryData(T)",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    },
+    "isCacheable()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "WebSocketWindwardContext(WindwardRequest, WindwardResponse)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.netty.handler.HttpServerHandler#initContext(ChannelHandlerContext, FullHttpRequest, FunctionMetaInfo)",
+          "lines": [
+            234
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.support.EnhancedFunction": {},
+  "org.flmelody.support.FunctionDefinition": {
+    "empty()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            277
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findFunctionSmartly(F)",
+          "lines": [
+            52
+          ]
+        }
+      ]
+    },
+    "builder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            70
+          ]
+        }
+      ]
+    },
+    "getClassname()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            284
+          ]
+        }
+      ]
+    },
+    "getMethod()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            285
+          ]
+        }
+      ]
+    },
+    "getParameterTypes()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "getReturnType()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "FunctionDefinition()": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionDefinition#builder()",
+          "lines": [
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.support.FunctionDefinition.FunctionDefinitionBuilder": {
+    "classname(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    },
+    "method(String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    },
+    "parameterType(Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    },
+    "returnType(Class)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findRegularFunction(F)",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            95
+          ]
+        }
+      ]
+    },
+    "FunctionDefinitionBuilder(FunctionDefinition)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionDefinition#builder()",
+          "lines": [
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.support.FunctionHelper": {
+    "resolveFunction(F)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "findFunctionSmartly(F)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#resolveFunction(F)",
+          "lines": [
+            39
+          ]
+        }
+      ]
+    },
+    "findRegularFunction(F)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findFunctionSmartly(F)",
+          "lines": [
+            47
+          ]
+        }
+      ]
+    },
+    "findLambdaFunction(F)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findFunctionSmartly(F)",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    },
+    "getSerializedLambda(F)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#findLambdaFunction(F)",
+          "lines": [
+            72
+          ]
+        }
+      ]
+    },
+    "writeReplace(F)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.support.FunctionHelper#getSerializedLambda(F)",
+          "lines": [
+            99
+          ]
+        }
+      ]
+    },
+    "FunctionHelper()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  },
+  "org.flmelody.util.AntPathMatcher": {
+    "isMatch(String, String)": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#matchRouter(String, String)",
+          "lines": [
+            218
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.ws.ExtensionalWebSocketPlugin#isMatch(String)",
+          "lines": [
+            77
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#isMatch(String, String)",
+          "lines": [
+            65,
+            50,
+            70,
+            58,
+            77
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#doubleAsteriskMatch(String, String)",
+          "lines": [
+            84
+          ]
+        }
+      ]
+    },
+    "doubleAsteriskMatch(String, String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#isMatch(String, String)",
+          "lines": [
+            59
+          ]
+        }
+      ]
+    },
+    "newBuild()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "skipBlanks(String)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#isMatch(String, String)",
+          "lines": [
+            73
+          ]
+        }
+      ]
+    },
+    "compareChar(char, char)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#isMatch(String, String)",
+          "lines": [
+            76
+          ]
+        }
+      ]
+    },
+    "AntPathMatcher(char, boolean, boolean, boolean)": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.AntPathMatcher.Builder#build()",
+          "lines": [
+            145
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.util.AntPathMatcher.Builder": {
+    "withPathSeparator(char)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "withIgnoreCase()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "withMatchStart()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "withTrimTokens()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "build()": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "Builder()": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.AntPathMatcher#newBuild()",
+          "lines": [
+            91
+          ]
+        }
+      ]
+    }
+  },
+  "org.flmelody.util.GsonUtil": {
+    "toJson(I)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "toObject(String, Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "GsonUtil()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  },
+  "org.flmelody.util.JacksonUtil": {
+    "toJson(I)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "toObject(String, Class)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "toMap(I)": {
+      "type": "PUBLIC",
+      "caller": []
+    },
+    "JacksonUtil()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  },
+  "org.flmelody.util.UrlUtil": {
+    "buildUrl(String[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.AbstractRouterGroup#registerRouter(String, String, I, Class)",
+          "lines": [
+            265
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.BaseStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            75
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.resource.FixedStaticResourcePlugin#findResource(String, StaticResource)",
+          "lines": [
+            84,
+            76,
+            92
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.plugin.view.AbstractViewPlugin#resolveView(String, Map)",
+          "lines": [
+            52
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#group(String)",
+          "lines": [
+            174
+          ]
+        },
+        {
+          "sig": "org.flmelody.core.Windward#resourceGroup(String)",
+          "lines": [
+            188
+          ]
+        }
+      ]
+    },
+    "UrlUtil()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  },
+  "org.flmelody.util.ValidationUtil": {
+    "validate(JsonPlugin, String, Class, Class[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Class, Class[])",
+          "lines": [
+            49
+          ]
+        }
+      ]
+    },
+    "validate(JsonPlugin, String, Type, Class[])": {
+      "type": "PUBLIC",
+      "caller": [
+        {
+          "sig": "org.flmelody.core.DefaultRequestReader#bindJson(String, Type, Class[])",
+          "lines": [
+            57
+          ]
+        }
+      ]
+    },
+    "validate(T, Class[])": {
+      "type": "PRIVATE",
+      "caller": [
+        {
+          "sig": "org.flmelody.util.ValidationUtil#validate(JsonPlugin, String, Class, Class[])",
+          "lines": [
+            51
+          ]
+        },
+        {
+          "sig": "org.flmelody.util.ValidationUtil#validate(JsonPlugin, String, Type, Class[])",
+          "lines": [
+            66
+          ]
+        }
+      ]
+    },
+    "ValidationUtil()": {
+      "type": "PRIVATE",
+      "caller": []
+    }
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "details": {
+    "SparkPodSpec_copyFrom": {
+      "process_init_response": 5.936497211456299,
+      "process_case_response": 41.3217568397522,
+      "check_test_class": 29.84030318260193
+    },
+    "ApplicationSubmissionHelper_getExecutorSpec": {
+      "process_init_response": 6.578100919723511,
+      "process_case_response": 47.979095458984375,
+      "check_test_class": 21.2385094165802
+    },
+    "ApplicationSubmissionHelper_populateEnv": {
+      "process_init_response": 6.6278862953186035,
+      "process_case_response": 43.83948588371277,
+      "check_test_class": 2.8444979190826416
+    },
+    "SubmissionSummary_copyFrom": {
+      "process_init_response": 6.823878288269043,
+      "process_case_response": 39.38763689994812,
+      "check_test_class": 74.37039399147034
+    },
+    "ApplicationSubmissionHelper_getSparkConf": {
+      "process_init_response": 7.0273449420928955,
+      "process_case_response": 45.208221197128296,
+      "check_test_class": 64.79805898666382
+    },
+    "ApplicationSubmissionHelper_getDriverSpec": {
+      "process_init_response": 7.710035085678101,
+      "process_case_response": 57.836307525634766,
+      "check_test_class": 69.76833033561707
+    },
+    "PatternOptionBuilder_getValueType": {
+      "process_init_response": 2.8956823348999023,
+      "process_case_response": 13.360188484191895,
+      "check_test_class": 2.1501059532165527
+    },
+    "HelpFormatter_renderOptions": {
+      "process_init_response": 3.480616331100464,
+      "process_case_response": 37.62678098678589,
+      "check_test_class": 38.120447635650635
+    },
+    "QuotedPrintableCodec_encodeQuotedPrintable": {
+      "process_init_response": 3.494410276412964,
+      "process_case_response": 47.24414253234863,
+      "check_test_class": 68.99386811256409
+    },
+    "DoubleMetaphone_handleS": {
+      "process_init_response": 3.5741665363311768,
+      "process_case_response": 27.718373775482178,
+      "check_test_class": 101.54601263999939
+    },
+    "Rule_pattern": {
+      "process_init_response": 3.8300833702087402,
+      "process_case_response": 32.61060810089111,
+      "check_test_class": 52.953078746795654
+    },
+    "DoubleMetaphone_handleG": {
+      "process_init_response": 3.9435882568359375,
+      "process_case_response": 42.109527826309204,
+      "check_test_class": 112.27037572860718
+    },
+    "Base32_decode": {
+      "process_init_response": 4.158913850784302,
+      "process_case_response": 43.42061519622803,
+      "check_test_class": 104.84092307090759
+    },
+    "Base64_encode": {
+      "process_init_response": 5.723066329956055,
+      "process_case_response": 57.11140704154968,
+      "check_test_class": 101.5394983291626
+    },
+    "DaitchMokotoffSoundex_soundex": {
+      "process_init_response": 3.5459232330322266,
+      "process_case_response": 25.10482907295227,
+      "check_test_class": 60.116466999053955
+    },
+    "Base64_decode": {
+      "process_init_response": 7.085051774978638,
+      "process_case_response": 39.24227213859558,
+      "check_test_class": 3.9970715045928955
+    },
+    "Nysiis_transcodeRemaining": {
+      "process_init_response": 4.765853643417358,
+      "process_case_response": 24.043899536132812,
+      "check_test_class": 39.578508615493774
+    },
+    "ColognePhonetic_colognePhonetic": {
+      "process_init_response": 4.303567409515381,
+      "process_case_response": 56.782296895980835,
+      "check_test_class": 108.29051184654236
+    },
+    "Base32_encode": {
+      "process_init_response": 8.578579664230347,
+      "process_case_response": 41.336140155792236,
+      "check_test_class": 107.25073909759521
+    },
+    "MurmurHash3_hash128x64Internal": {
+      "process_init_response": 5.2853803634643555,
+      "process_case_response": 39.07347893714905,
+      "check_test_class": 1.6336441040039062
+    },
+    "Nysiis_nysiis": {
+      "process_init_response": 5.1768481731414795,
+      "process_case_response": 28.748138189315796,
+      "check_test_class": 124.91870284080505
+    },
+    "Md5Crypt_md5Crypt": {
+      "process_init_response": 4.626650333404541,
+      "process_case_response": 39.040119647979736,
+      "check_test_class": 1.80704665184021
+    },
+    "DoubleMetaphone_doubleMetaphone": {
+      "process_init_response": 4.290642499923706,
+      "process_case_response": 40.348231077194214,
+      "check_test_class": 78.48533821105957
+    },
+    "DoubleMetaphone_handleC": {
+      "process_init_response": 3.570626735687256,
+      "process_case_response": 37.97867679595947,
+      "check_test_class": 93.671875
+    },
+    "Metaphone_metaphone": {
+      "process_init_response": 5.779474496841431,
+      "process_case_response": 55.70255088806152,
+      "check_test_class": 90.10294842720032
+    },
+    "Sha2Crypt_sha2Crypt": {
+      "process_init_response": 4.695352554321289,
+      "process_case_response": 29.70895481109619,
+      "check_test_class": 190.2239124774933
+    },
+    "AbstractPatriciaTrie_put": {
+      "process_init_response": 2.045620918273926,
+      "process_case_response": 34.71282649040222,
+      "check_test_class": 83.0166916847229
+    },
+    "IteratorUtils_getIterator": {
+      "process_init_response": 4.172354698181152,
+      "process_case_response": 51.61418271064758,
+      "check_test_class": 58.14569115638733
+    },
+    "SequencesComparator_getMiddleSnake": {
+      "process_init_response": 4.195296049118042,
+      "process_case_response": 55.81181311607361,
+      "check_test_class": 2.8683509826660156
+    },
+    "Flat3Map_get": {
+      "process_init_response": 4.2634687423706055,
+      "process_case_response": 25.847026824951172,
+      "check_test_class": 4.69624662399292
+    },
+    "Flat3Map_containsKey": {
+      "process_init_response": 4.696043014526367,
+      "process_case_response": 19.134390592575073,
+      "check_test_class": 2.3739211559295654
+    },
+    "AbstractPatriciaTrie_nextEntryImpl": {
+      "process_init_response": 5.390233039855957,
+      "process_case_response": 48.7735538482666,
+      "check_test_class": 95.24312806129456
+    },
+    "Flat3Map_remove": {
+      "process_init_response": 5.959336757659912,
+      "process_case_response": 24.526578664779663,
+      "check_test_class": 2.376380205154419
+    },
+    "Flat3Map_equals": {
+      "process_init_response": 6.200214385986328,
+      "process_case_response": 28.75373387336731,
+      "check_test_class": 2.464028835296631
+    },
+    "AbstractPatriciaTrie_removeInternalEntry": {
+      "process_init_response": 6.507540225982666,
+      "process_case_response": 33.655332803726196,
+      "check_test_class": 72.61402153968811
+    },
+    "Flat3Map_put": {
+      "process_init_response": 4.56705904006958,
+      "process_case_response": 42.922337770462036,
+      "check_test_class": 2.3528897762298584
+    },
+    "Flat3Map_containsValue": {
+      "process_init_response": 4.651792764663696,
+      "process_case_response": 21.259803533554077,
+      "check_test_class": 1.9869015216827393
+    },
+    "TreeBidiMap_doRedBlackDelete": {
+      "process_init_response": 7.152830362319946,
+      "process_case_response": 45.78269672393799,
+      "check_test_class": 2.075605630874634
+    },
+    "AbstractPatriciaTrie_higherEntry": {
+      "process_init_response": 6.628450870513916,
+      "process_case_response": 31.791906118392944,
+      "check_test_class": 85.48986721038818
+    },
+    "TreeBidiMap_swapPosition": {
+      "process_init_response": 7.764390230178833,
+      "process_case_response": 40.092403173446655,
+      "check_test_class": 1.7947144508361816
+    },
+    "CSVParser_nextRecord": {
+      "process_init_response": 3.0385189056396484,
+      "process_case_response": 23.30711340904236,
+      "check_test_class": 97.5984742641449
+    },
+    "CSVParser_createHeaders": {
+      "process_init_response": 3.1794674396514893,
+      "process_case_response": 45.1445631980896,
+      "check_test_class": 61.64072251319885
+    },
+    "Lexer_parseEncapsulatedToken": {
+      "process_init_response": 3.841991662979126,
+      "process_case_response": 32.27857756614685,
+      "check_test_class": 3.9732778072357178
+    },
+    "Lexer_nextToken": {
+      "process_init_response": 4.474319934844971,
+      "process_case_response": 28.11184573173523,
+      "check_test_class": 97.19633913040161
+    },
+    "CSVFormat_toString": {
+      "process_init_response": 5.599447965621948,
+      "process_case_response": 16.286187648773193,
+      "check_test_class": 17.185733318328857
+    },
+    "CSVFormat_printWithQuotes": {
+      "process_init_response": 5.69400691986084,
+      "process_case_response": 29.24767279624939,
+      "check_test_class": 47.42810821533203
+    },
+    "FakeValuesService_resolveExpression": {
+      "process_init_response": 1.992572546005249,
+      "process_case_response": 48.36051392555237,
+      "check_test_class": 79.78175234794617
+    },
+    "FakeValuesService_resolveExpression_2": {
+      "process_init_response": 2.6457133293151855,
+      "process_case_response": 40.98937106132507,
+      "check_test_class": 51.817275285720825
+    },
+    "FakeValuesService_javaNameToYamlName": {
+      "process_init_response": 2.7764265537261963,
+      "process_case_response": 21.915003538131714,
+      "check_test_class": 2.807417154312134
+    },
+    "SqlTransformer_handlePrimitivesInArray": {
+      "process_init_response": 3.651174306869507,
+      "process_case_response": 34.085198163986206,
+      "check_test_class": 4.248597145080566
+    },
+    "FakeValuesService_bothify": {
+      "process_init_response": 3.7157933712005615,
+      "process_case_response": 29.835139989852905,
+      "check_test_class": 63.010183572769165
+    },
+    "FakeValues_toJavaNames": {
+      "process_init_response": 4.884807348251343,
+      "process_case_response": 33.15779113769531,
+      "check_test_class": 1.9666907787322998
+    },
+    "Primitives_unwrap": {
+      "process_init_response": 2.7860395908355713,
+      "process_case_response": 13.151164054870605,
+      "check_test_class": 1.5133538246154785
+    },
+    "JsonReader_skipValue": {
+      "process_init_response": 3.678260087966919,
+      "process_case_response": 37.81262230873108,
+      "check_test_class": 104.64037704467773
+    },
+    "JsonTreeReader_peek": {
+      "process_init_response": 3.975156307220459,
+      "process_case_response": 25.20944356918335,
+      "check_test_class": 46.372910022735596
+    },
+    "JsonReader_doPeek": {
+      "process_init_response": 4.097841739654541,
+      "process_case_response": 54.12324929237366,
+      "check_test_class": 1.787374496459961
+    },
+    "JsonReader_peek": {
+      "process_init_response": 4.265365839004517,
+      "process_case_response": 32.95781350135803,
+      "check_test_class": 66.95816278457642
+    },
+    "JsonReader_peekNumber": {
+      "process_init_response": 4.351434946060181,
+      "process_case_response": 42.45839524269104,
+      "check_test_class": 1.5569133758544922
+    },
+    "$Gson$Types_resolve": {
+      "process_init_response": 5.12626838684082,
+      "process_case_response": 41.46198511123657,
+      "check_test_class": 20.243934154510498
+    },
+    "ConstructorConstructor_newDefaultImplementationConstructor": {
+      "process_init_response": 5.6836464405059814,
+      "process_case_response": 21.205345392227173,
+      "check_test_class": 17.065746545791626
+    },
+    "LinkedTreeMap_find": {
+      "process_init_response": 3.066469430923462,
+      "process_case_response": 31.256528615951538,
+      "check_test_class": 19.932718515396118
+    },
+    "Primitives_wrap": {
+      "process_init_response": 2.515843391418457,
+      "process_case_response": 12.654451131820679,
+      "check_test_class": 1.5979728698730469
+    },
+    "JsonReader_nextNonWhitespace": {
+      "process_init_response": 3.4813554286956787,
+      "process_case_response": 24.796538591384888,
+      "check_test_class": 1.8198268413543701
+    },
+    "ObjectTypeAdapter_read": {
+      "process_init_response": 2.0637500286102295,
+      "process_case_response": 29.23048758506775,
+      "check_test_class": 2.341646671295166
+    },
+    "JsonReader_nextUnquotedValue": {
+      "process_init_response": 6.047130107879639,
+      "process_case_response": 32.10044980049133,
+      "check_test_class": 92.01933455467224
+    },
+    "Excluder_excludeField": {
+      "process_init_response": 5.79601788520813,
+      "process_case_response": 33.94023418426514,
+      "check_test_class": 61.939414739608765
+    },
+    "ReflectiveTypeAdapterFactory_getBoundFields": {
+      "process_init_response": 4.37639045715332,
+      "process_case_response": 41.515848875045776,
+      "check_test_class": 60.619606018066406
+    },
+    "TypeToken_isAssignableFrom": {
+      "process_init_response": 5.83346700668335,
+      "process_case_response": 28.933406591415405,
+      "check_test_class": 1.732100248336792
+    },
+    "LinkedTreeMap_rebalance": {
+      "process_init_response": 5.836054801940918,
+      "process_case_response": 38.50601243972778,
+      "check_test_class": 67.2793927192688
+    },
+    "JsonReader_readEscapeCharacter": {
+      "process_init_response": 4.216615200042725,
+      "process_case_response": 22.00134301185608,
+      "check_test_class": 2.731966733932495
+    },
+    "$Gson$Types_getGenericSupertype": {
+      "process_init_response": 5.221420764923096,
+      "process_case_response": 22.63814949989319,
+      "check_test_class": 105.89527606964111
+    },
+    "$Gson$Types_equals": {
+      "process_init_response": 7.467661619186401,
+      "process_case_response": 23.984859704971313,
+      "check_test_class": 55.69655394554138
+    },
+    "StringBin_locate": {
+      "process_init_response": 2.2955400943756104,
+      "process_case_response": 20.721389770507812,
+      "check_test_class": 12.644346237182617
+    },
+    "DTDParser_formatInternal": {
+      "process_init_response": 3.161411762237549,
+      "process_case_response": 18.607417106628418,
+      "check_test_class": 110.07599210739136
+    },
+    "WalkerNORMALIZE_analyzeMultiText": {
+      "process_init_response": 4.795327186584473,
+      "process_case_response": 36.539395570755005,
+      "check_test_class": 65.00905919075012
+    },
+    "XPathHelper_getSingleStep": {
+      "process_init_response": 5.518317461013794,
+      "process_case_response": 23.209389209747314,
+      "check_test_class": 75.84201097488403
+    },
+    "AbstractStAXStreamProcessor_printDocument": {
+      "process_init_response": 5.898674249649048,
+      "process_case_response": 32.17502021789551,
+      "check_test_class": 61.06512236595154
+    },
+    "StAXStreamBuilder_processPrunableElement": {
+      "process_init_response": 3.0567431449890137,
+      "process_case_response": 50.49410700798035,
+      "check_test_class": 94.21492457389832
+    },
+    "AbstractXMLOutputProcessor_printDocument": {
+      "process_init_response": 6.221215009689331,
+      "process_case_response": 35.84055233001709,
+      "check_test_class": 25.56860852241516
+    },
+    "AbstractStAXStreamProcessor_printContent": {
+      "process_init_response": 7.471096038818359,
+      "process_case_response": 31.05221199989319,
+      "check_test_class": 42.755683183670044
+    },
+    "Element_getNamespace": {
+      "process_init_response": 2.7062602043151855,
+      "process_case_response": 16.92792582511902,
+      "check_test_class": 12.74510931968689
+    },
+    "AbstractSAXOutputProcessor_printContent": {
+      "process_init_response": 8.474481344223022,
+      "process_case_response": 37.847984790802,
+      "check_test_class": 81.6035795211792
+    },
+    "Element_getNamespacesInScope": {
+      "process_init_response": 3.0412487983703613,
+      "process_case_response": 31.138890504837036,
+      "check_test_class": 23.284730195999146
+    },
+    "AbstractFormattedWalker_next": {
+      "process_init_response": 6.806272268295288,
+      "process_case_response": 55.7410728931427,
+      "check_test_class": 68.34689426422119
+    },
+    "Verifier_isXMLPublicIDCharacter": {
+      "process_init_response": 3.597405195236206,
+      "process_case_response": 14.609763383865356,
+      "check_test_class": 1.4402551651000977
+    },
+    "Format_escapeText": {
+      "process_init_response": 3.798539161682129,
+      "process_case_response": 23.72359561920166,
+      "check_test_class": 16.782360076904297
+    },
+    "Verifier_isXMLExtender": {
+      "process_init_response": 3.938638687133789,
+      "process_case_response": 16.329029321670532,
+      "check_test_class": 26.047754049301147
+    },
+    "AbstractXMLOutputProcessor_printContent": {
+      "process_init_response": 6.757523536682129,
+      "process_case_response": 33.90704703330994,
+      "check_test_class": 2.550250768661499
+    },
+    "WalkerTRIM_analyzeMultiText": {
+      "process_init_response": 4.2065393924713135,
+      "process_case_response": 36.238077878952026,
+      "check_test_class": 64.39137887954712
+    },
+    "Format_escapeAttribute": {
+      "process_init_response": 3.404543161392212,
+      "process_case_response": 25.63468313217163,
+      "check_test_class": 38.95194935798645
+    },
+    "SAXHandler_startElement": {
+      "process_init_response": 5.496375799179077,
+      "process_case_response": 51.54190444946289,
+      "check_test_class": 77.45215344429016
+    },
+    "AbstractStAXEventProcessor_printDocument": {
+      "process_init_response": 6.121732234954834,
+      "process_case_response": 39.769349098205566,
+      "check_test_class": 46.009321451187134
+    },
+    "AbstractStAXEventProcessor_printContent": {
+      "process_init_response": 8.377931833267212,
+      "process_case_response": 32.2262008190155,
+      "check_test_class": 2.9006547927856445
+    },
+    "ByteMachine_addEndOfMatch": {
+      "process_init_response": 1.7626338005065918,
+      "process_case_response": 34.628419160842896,
+      "check_test_class": 69.5584545135498
+    },
+    "ByteMachine_doTransitionOn": {
+      "process_init_response": 2.2264702320098877,
+      "process_case_response": 45.369765520095825,
+      "check_test_class": 60.85296368598938
+    },
+    "ByteMachine_findRangePattern": {
+      "process_init_response": 3.0483689308166504,
+      "process_case_response": 38.723557472229004,
+      "check_test_class": 60.357741594314575
+    },
+    "MachineComplexityEvaluator_evaluate": {
+      "process_init_response": 3.225487232208252,
+      "process_case_response": 39.35243844985962,
+      "check_test_class": 85.46796917915344
+    },
+    "MachineComplexityEvaluator_getMatchesAccessibleFromEachTransition": {
+      "process_init_response": 1.2098782062530518,
+      "process_case_response": 27.010894775390625,
+      "check_test_class": 104.8705792427063
+    },
+    "JsonRuleCompiler_writeRules": {
+      "process_init_response": 5.123290538787842,
+      "process_case_response": 33.226402044296265,
+      "check_test_class": 61.45359206199646
+    },
+    "ByteMachine_addRangePattern": {
+      "process_init_response": 3.802949905395508,
+      "process_case_response": 31.370267629623413,
+      "check_test_class": 18.99827265739441
+    },
+    "Ruler_matches": {
+      "process_init_response": 6.0953710079193115,
+      "process_case_response": 46.77214598655701,
+      "check_test_class": 78.74302411079407
+    },
+    "ByteMachine_deleteRangePattern": {
+      "process_init_response": 3.659369707107544,
+      "process_case_response": 35.06109929084778,
+      "check_test_class": 25.114091396331787
+    },
+    "GenericMachine_deleteStep": {
+      "process_init_response": 1.5933759212493896,
+      "process_case_response": 43.98400807380676,
+      "check_test_class": 100.55366563796997
+    },
+    "ByteMachine_addMatchReferences": {
+      "process_init_response": 7.680144548416138,
+      "process_case_response": 29.358004331588745,
+      "check_test_class": 38.22950553894043
+    },
+    "JsonRuleCompiler_processMatchExpression": {
+      "process_init_response": 8.803730487823486,
+      "process_case_response": 36.38236689567566,
+      "check_test_class": 69.5832531452179
+    },
+    "RuleCompiler_processMatchExpression": {
+      "process_init_response": 5.796948432922363,
+      "process_case_response": 37.93587803840637,
+      "check_test_class": 23.061991691589355
+    },
+    "ByteMachine_findMatchPattern": {
+      "process_init_response": 4.114111423492432,
+      "process_case_response": 32.80765771865845,
+      "check_test_class": 62.96994924545288
+    },
+    "RuleCompiler_writeRules": {
+      "process_init_response": 4.286240339279175,
+      "process_case_response": 35.38965344429016,
+      "check_test_class": 37.947078227996826
+    },
+    "ByteMachine_updateMatchReferences": {
+      "process_init_response": 7.82272744178772,
+      "process_case_response": 29.784942150115967,
+      "check_test_class": 54.05009913444519
+    },
+    "AntPathMatcher_isMatch": {
+      "process_init_response": 3.748828172683716,
+      "process_case_response": 32.22005653381348,
+      "check_test_class": 48.12665128707886
+    },
+    "AbstractRouterGroup_matchRouter": {
+      "process_init_response": 4.352287769317627,
+      "process_case_response": 41.94430065155029,
+      "check_test_class": 118.65651726722717
+    }
+  }
+}
